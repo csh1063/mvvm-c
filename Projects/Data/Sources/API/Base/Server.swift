@@ -1,0 +1,32 @@
+//
+//  Server.swift
+//  RecipeManager
+//
+//  Created by sanghyeon on 9/5/25.
+//
+
+import Foundation
+
+enum ServerType {
+    case dev
+    case prod
+    case stage
+}
+
+struct Server {
+//    #if DEBUG
+//    static var type: ServerType = .dev
+//    #else
+//    static var type: ServerType = .prod
+//    #endif
+    
+    static var url: String {
+//        switch self.type {
+////        case .dev:
+////        case .prod:
+////        case .stage:
+//        default: return "http://127.0.0.1:3000"
+//        }
+        return "http://127.0.0.1:3000"
+    }
+}
