@@ -83,6 +83,7 @@ public final class MainViewModel {
     
     private var currentPage = 0
     private var hasNext = false
+    private var isLoading = false
     private var cancellables = Set<AnyCancellable>()
     
     // Input로 이벤트 받기
@@ -115,7 +116,7 @@ public final class MainViewModel {
             case .willAppear, .reload:
                 self.loadPosts(page: 0)
             case .loadNextPage:
-                guard self.hasNext else { return }
+                guard self.hasNext, !self.isLoading else { return }
                 self.loadPosts(page: self.currentPage + 1)
             case .logout:
                 self.logout()
@@ -128,7 +129,13 @@ public final class MainViewModel {
     // MARK: - Load Posts
     private func loadPosts(page: Int) {
         isLoadingSubject.send(true)
+        self.isLoading = true
         Task {
+            defer {
+                self.isLoadingSubject.send(false)
+                self.isLoading = false
+            }
+            
             do {
                 let result = try await useCase.execute(query: currentQuery, page: page)
                 self.currentPage = page
@@ -137,14 +144,12 @@ public final class MainViewModel {
                 if page == 0 {
                     self.itemsSubject.send(result.list)
                 } else {
-                    self.itemsSubject.append(<#T##elements: [Post]...##[Post]#>)
-                    self.itemsSubject.value.append(contentsOf: result.list)
-                    self.itemsSubject.send(self.itemsSubject.value)
+                    var oriList = self.itemsSubject.value
+                    oriList.append(contentsOf: result.list)
+                    self.itemsSubject.send(oriList)
                 }
-                self.isLoadingSubject.send(false)
             } catch {
                 print("Error:", error)
-                self.isLoadingSubject.send(false)
             }
         }
     }

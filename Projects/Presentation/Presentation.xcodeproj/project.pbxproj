@@ -7,13 +7,28 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		020732270DA8F4D93CF15E36 /* UIView+Publisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D69F6182A2C16DAFE96B0D8 /* UIView+Publisher.swift */; };
+		12DE63A152EA7E5EA08A7465 /* BaseCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9DC71A443A56D4999F6BFB0 /* BaseCoordinator.swift */; };
+		2407B9AB101B005F8A06EF42 /* UIControl+Publisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0FD52E6E8B6E4360D5A87F6 /* UIControl+Publisher.swift */; };
+		25DCBF77A852951FF33382FA /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 717A82BE2EAB93D062C88993 /* LoginViewModel.swift */; };
+		30EF394D9F3328BC3F1BCB3C /* UITextField+Publisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FBDC32312E5E80B3967381F /* UITextField+Publisher.swift */; };
+		31107377C94EE22A1E5FD67F /* SplashViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D7BED52C187B9DC312AD0E8 /* SplashViewModel.swift */; };
+		366867FB874F29B6196F9904 /* UIGestureRecognizer+Publisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = B317F5EDBB1800991920928A /* UIGestureRecognizer+Publisher.swift */; };
 		3A931586142DD3E5CF29CB2C /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11476A3D7B47FCB00D135AE5 /* ViewController.swift */; };
 		3BA2ACAE80D538954FE53359 /* Kingfisher.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DAF37120CD93338E2FDE8F39 /* Kingfisher.framework */; };
+		4CBB27F7B63BE0497C778288 /* SplashCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1DFADB91C9C20B195DC6FDC /* SplashCoordinator.swift */; };
+		51C39B99D7069B547F6F2340 /* AppDIContainerType.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7C1C55027FD6B253D95BCAA /* AppDIContainerType.swift */; };
 		550A378C83436838E543D472 /* SnapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CEB9EB9C6C13C8F825E27E73 /* SnapKit.framework */; };
+		56EF0062828B0D32AB07C478 /* LoginCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B3DEF4628EEBCA81692E8A9 /* LoginCoordinator.swift */; };
+		7B99E8D8E3ABCF926B500889 /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25A9A8D16D9714C46AE871A3 /* MainViewController.swift */; };
+		816DA425CF89A37BB407B2E7 /* MainCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34AD422405AEA0A6A12AAD28 /* MainCoordinator.swift */; };
 		8724723A2379F5A075E0F080 /* TuistAssets+Presentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B0961E8873C1BFDA61108A2 /* TuistAssets+Presentation.swift */; };
 		9A38F45616541E23B2BD7536 /* Domain.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 82F0720D9B464CF8F3E51AD1 /* Domain.framework */; };
+		A810B34C3896A142DDC1B7BD /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D55380062BB92CC4207311E7 /* LoginViewController.swift */; };
 		BE1C96F586291D0D02157D57 /* TuistBundle+Presentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDAD9FCDF00A8502F0CDC9F1 /* TuistBundle+Presentation.swift */; };
+		D42E0F0F75FAEAF72E9D94EF /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A1A9C282BE62BA859D280F2 /* SplashViewController.swift */; };
 		D99957B25A13351D2C1CDBC3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 92D379FC79776FBC7A77423B /* Assets.xcassets */; };
+		F097582F03D0AF2310271FC3 /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B151F381F6CDC55F11B9D90 /* MainViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -32,21 +47,32 @@
 /* Begin PBXFileReference section */
 		11476A3D7B47FCB00D135AE5 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		134AEE009D928C7E39EAF4CD /* Presentation-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Presentation-Info.plist"; sourceTree = "<group>"; };
+		25A9A8D16D9714C46AE871A3 /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
 		342AE4EAEE40294F0A26F2B8 /* Presentation.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Presentation.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		34AD422405AEA0A6A12AAD28 /* MainCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainCoordinator.swift; sourceTree = "<group>"; };
+		3A1A9C282BE62BA859D280F2 /* SplashViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewController.swift; sourceTree = "<group>"; };
 		4B0961E8873C1BFDA61108A2 /* TuistAssets+Presentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistAssets+Presentation.swift"; sourceTree = "<group>"; };
+		4B3DEF4628EEBCA81692E8A9 /* LoginCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginCoordinator.swift; sourceTree = "<group>"; };
+		6D69F6182A2C16DAFE96B0D8 /* UIView+Publisher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+Publisher.swift"; sourceTree = "<group>"; };
+		6FBDC32312E5E80B3967381F /* UITextField+Publisher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UITextField+Publisher.swift"; sourceTree = "<group>"; };
+		717A82BE2EAB93D062C88993 /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
 		82F0720D9B464CF8F3E51AD1 /* Domain.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Domain.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B151F381F6CDC55F11B9D90 /* MainViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewModel.swift; sourceTree = "<group>"; };
+		8D7BED52C187B9DC312AD0E8 /* SplashViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewModel.swift; sourceTree = "<group>"; };
 		92D379FC79776FBC7A77423B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B317F5EDBB1800991920928A /* UIGestureRecognizer+Publisher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIGestureRecognizer+Publisher.swift"; sourceTree = "<group>"; };
 		BDAD9FCDF00A8502F0CDC9F1 /* TuistBundle+Presentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistBundle+Presentation.swift"; sourceTree = "<group>"; };
+		C1DFADB91C9C20B195DC6FDC /* SplashCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashCoordinator.swift; sourceTree = "<group>"; };
+		C7C1C55027FD6B253D95BCAA /* AppDIContainerType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDIContainerType.swift; sourceTree = "<group>"; };
 		CEB9EB9C6C13C8F825E27E73 /* SnapKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = SnapKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D0FD52E6E8B6E4360D5A87F6 /* UIControl+Publisher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIControl+Publisher.swift"; sourceTree = "<group>"; };
+		D55380062BB92CC4207311E7 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
 		DAF37120CD93338E2FDE8F39 /* Kingfisher.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Kingfisher.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F9DC71A443A56D4999F6BFB0 /* BaseCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseCoordinator.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		1971C4A12ECB1B01002E256A /* Main */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Main; sourceTree = "<group>"; };
-		1971C4A82ECB1B28002E256A /* Splash */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Splash; sourceTree = "<group>"; };
-		1971C4AF2ECB1B3D002E256A /* Login */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Login; sourceTree = "<group>"; };
-		1971C4BB2ECB1C2F002E256A /* Base */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Base; sourceTree = "<group>"; };
-		1971C5142ECDEABE002E256A /* Common */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Common; sourceTree = "<group>"; };
+		1926BA512EE036BD006441A4 /* Cell */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Cell; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -72,6 +98,17 @@
 			path = Sources;
 			sourceTree = "<group>";
 		};
+		1009B98B90CE1A80040E5A44 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				D0FD52E6E8B6E4360D5A87F6 /* UIControl+Publisher.swift */,
+				B317F5EDBB1800991920928A /* UIGestureRecognizer+Publisher.swift */,
+				6FBDC32312E5E80B3967381F /* UITextField+Publisher.swift */,
+				6D69F6182A2C16DAFE96B0D8 /* UIView+Publisher.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
 		4750F860E7126A4865576EA5 /* Derived */ = {
 			isa = PBXGroup;
 			children = (
@@ -79,6 +116,15 @@
 				0A59867E452FCDCC30C04318 /* Sources */,
 			);
 			path = Derived;
+			sourceTree = "<group>";
+		};
+		495C291A2CF45EDEA56D4BCB /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				C7C1C55027FD6B253D95BCAA /* AppDIContainerType.swift */,
+				F9DC71A443A56D4999F6BFB0 /* BaseCoordinator.swift */,
+			);
+			path = Base;
 			sourceTree = "<group>";
 		};
 		4C813A262FB7BAE2D823EAF8 /* InfoPlists */ = {
@@ -89,14 +135,24 @@
 			path = InfoPlists;
 			sourceTree = "<group>";
 		};
+		8D825CA6F8A9CE5FCB00787B /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				4B3DEF4628EEBCA81692E8A9 /* LoginCoordinator.swift */,
+				D55380062BB92CC4207311E7 /* LoginViewController.swift */,
+				717A82BE2EAB93D062C88993 /* LoginViewModel.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
 		ACFC6E8F6D299B22A1D9900B /* Sources */ = {
 			isa = PBXGroup;
 			children = (
-				1971C5142ECDEABE002E256A /* Common */,
-				1971C4BB2ECB1C2F002E256A /* Base */,
-				1971C4AF2ECB1B3D002E256A /* Login */,
-				1971C4A82ECB1B28002E256A /* Splash */,
-				1971C4A12ECB1B01002E256A /* Main */,
+				495C291A2CF45EDEA56D4BCB /* Base */,
+				1009B98B90CE1A80040E5A44 /* Common */,
+				8D825CA6F8A9CE5FCB00787B /* Login */,
+				DED047989677029CD5A784C9 /* Main */,
+				C086964BB7EBA7D39310EB89 /* Splash */,
 				11476A3D7B47FCB00D135AE5 /* ViewController.swift */,
 			);
 			path = Sources;
@@ -110,6 +166,27 @@
 				ACFC6E8F6D299B22A1D9900B /* Sources */,
 			);
 			name = Project;
+			sourceTree = "<group>";
+		};
+		C086964BB7EBA7D39310EB89 /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				C1DFADB91C9C20B195DC6FDC /* SplashCoordinator.swift */,
+				3A1A9C282BE62BA859D280F2 /* SplashViewController.swift */,
+				8D7BED52C187B9DC312AD0E8 /* SplashViewModel.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		DED047989677029CD5A784C9 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				1926BA512EE036BD006441A4 /* Cell */,
+				34AD422405AEA0A6A12AAD28 /* MainCoordinator.swift */,
+				25A9A8D16D9714C46AE871A3 /* MainViewController.swift */,
+				8B151F381F6CDC55F11B9D90 /* MainViewModel.swift */,
+			);
+			path = Main;
 			sourceTree = "<group>";
 		};
 		DFA6680B59E84C015701A0CD /* Resources */ = {
@@ -156,11 +233,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				1971C4A12ECB1B01002E256A /* Main */,
-				1971C4A82ECB1B28002E256A /* Splash */,
-				1971C4AF2ECB1B3D002E256A /* Login */,
-				1971C4BB2ECB1C2F002E256A /* Base */,
-				1971C5142ECDEABE002E256A /* Common */,
+				1926BA512EE036BD006441A4 /* Cell */,
 			);
 			name = Presentation;
 			packageProductDependencies = (
@@ -176,7 +249,6 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1620;
 				ORGANIZATIONNAME = sanghyeon;
 			};
 			buildConfigurationList = 1F46484E0096B2E0258B70F5 /* Build configuration list for PBXProject "Presentation" */;
@@ -215,6 +287,21 @@
 			files = (
 				8724723A2379F5A075E0F080 /* TuistAssets+Presentation.swift in Sources */,
 				BE1C96F586291D0D02157D57 /* TuistBundle+Presentation.swift in Sources */,
+				51C39B99D7069B547F6F2340 /* AppDIContainerType.swift in Sources */,
+				12DE63A152EA7E5EA08A7465 /* BaseCoordinator.swift in Sources */,
+				2407B9AB101B005F8A06EF42 /* UIControl+Publisher.swift in Sources */,
+				366867FB874F29B6196F9904 /* UIGestureRecognizer+Publisher.swift in Sources */,
+				30EF394D9F3328BC3F1BCB3C /* UITextField+Publisher.swift in Sources */,
+				020732270DA8F4D93CF15E36 /* UIView+Publisher.swift in Sources */,
+				56EF0062828B0D32AB07C478 /* LoginCoordinator.swift in Sources */,
+				A810B34C3896A142DDC1B7BD /* LoginViewController.swift in Sources */,
+				25DCBF77A852951FF33382FA /* LoginViewModel.swift in Sources */,
+				816DA425CF89A37BB407B2E7 /* MainCoordinator.swift in Sources */,
+				7B99E8D8E3ABCF926B500889 /* MainViewController.swift in Sources */,
+				F097582F03D0AF2310271FC3 /* MainViewModel.swift in Sources */,
+				4CBB27F7B63BE0497C778288 /* SplashCoordinator.swift in Sources */,
+				D42E0F0F75FAEAF72E9D94EF /* SplashViewController.swift in Sources */,
+				31107377C94EE22A1E5FD67F /* SplashViewModel.swift in Sources */,
 				3A931586142DD3E5CF29CB2C /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -261,7 +348,6 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -315,7 +401,6 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;

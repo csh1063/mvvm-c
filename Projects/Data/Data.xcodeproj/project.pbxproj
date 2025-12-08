@@ -3,15 +3,41 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 70;
+	objectVersion = 55;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		01309DA478AC22159D054601 /* Moya.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E38D43CEE696BFEF020903BE /* Moya.framework */; };
+		1F6CC88B68749752472735E0 /* AuthPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1B139093CE3A32FE27A2865 /* AuthPlugin.swift */; };
+		37ABF1F23301F9CEA4E42572 /* BaseAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6151C73DC25713D25ADDC9E9 /* BaseAPI.swift */; };
+		39979C54A15F6F7715CF11D1 /* SplashService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE46EA76D426BA5E86100FA8 /* SplashService.swift */; };
+		49A1DA52505177BD3257FDA1 /* SplashDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6168BCA803897A2E3921FD1A /* SplashDTO.swift */; };
+		54A2E62D0EC1FE15C4EC0D50 /* BaseDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA2C733233FE6C2AD8240B99 /* BaseDTO.swift */; };
+		553D2CE80FA966FF654682AD /* Server.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7CC93DAC605DA75124776D3 /* Server.swift */; };
+		555C75D039682D2DE71B0A72 /* PostDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F63FDBF1B2EB2124DDC81F7 /* PostDTO.swift */; };
+		5B653EC03CA41EE5997F7A36 /* DefaultSplashRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 726787FD0788DBF83BC16121 /* DefaultSplashRepository.swift */; };
+		5E0BF61B28F4E905B8C9481C /* SplashAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A08596540ACE64A15FF9F91 /* SplashAPI.swift */; };
 		5EA569B0768E5AD816A9A987 /* CombineMoya.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 742288D39DB3A440246920F5 /* CombineMoya.framework */; };
+		612CFFA03A1B7D82B2BE3BA0 /* UserService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A767FB3C2736C0E58E6B5F4D /* UserService.swift */; };
+		6F9BE73DB268A53493550E6B /* DefaultPostRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF62751516E45B1386682DAC /* DefaultPostRepository.swift */; };
 		73E2CFE7B15DA84447EEB8D8 /* Data.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6D92AA65F88824A7589C1FF /* Data.swift */; };
+		7695E8C3B2189E4D89ACCA50 /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CB310A3565F6448B5BC35B9 /* NetworkManager.swift */; };
+		7FB70958E7BF4019A5C80763 /* MoyaLoggingPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D08035744E740B19598B050 /* MoyaLoggingPlugin.swift */; };
+		80C880AA3A81459FC698D45B /* PostService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 664996D1D04BC4EF1851E551 /* PostService.swift */; };
+		88C3254258A9147BB32522D0 /* BaseProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9E50197DB829A87EBA37CC8 /* BaseProvider.swift */; };
 		901ACA7B98089AB702ADA830 /* Domain.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 06FAA1459D11CCE724C34195 /* Domain.framework */; };
+		B213BE3C880401868D06AEA4 /* PostAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76AB6E94CB626E2B27A77D69 /* PostAPI.swift */; };
 		B2F8FBFA915F696CCCA4152A /* Alamofire.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A3B0D3D8C7049B6856791C1D /* Alamofire.framework */; };
+		B8034F0D29AA8E07C019DA41 /* PostMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF313B13414D27472CA3DEFA /* PostMapper.swift */; };
+		C02E6B51FD1D73FF8E93DAB3 /* DefaultUserRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = F26090A2B19C5AA45B32A9C0 /* DefaultUserRepository.swift */; };
+		C123CA3461D0363FE50277D4 /* UserMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6717A72BFD3FCCBE7A7E0BA4 /* UserMapper.swift */; };
+		C2A87053C2062E56B0397912 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19F9B627B1C1ECCF4120E76F /* KeychainHelper.swift */; };
+		C6228DA83CA85A9C3CE125FA /* BaseError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13EFA5B24E7013499B486C2C /* BaseError.swift */; };
+		C651450F55B1CD9A8F1959D5 /* UserAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80F645A7FDC40F97D2B71E1B /* UserAPI.swift */; };
+		E6785667C8E247C344474CBB /* TokenRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050263DDA587409393A9328A /* TokenRepository.swift */; };
+		E7BE64495BA28717D4B71BC1 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A5072924214172E5D91050 /* SessionManager.swift */; };
+		F94A245293316813B9043311 /* UserDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13BFE3B58E11FAC056C5FFC6 /* UserDTO.swift */; };
+		FA067152ED4AD250FE41C8F4 /* BaseMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACEF611FF30CCDDAEE181DB3 /* BaseMapper.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -29,23 +55,39 @@
 
 /* Begin PBXFileReference section */
 		033B57EACF093CA22F91EAB9 /* Data-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Data-Info.plist"; sourceTree = "<group>"; };
+		050263DDA587409393A9328A /* TokenRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokenRepository.swift; sourceTree = "<group>"; };
 		06FAA1459D11CCE724C34195 /* Domain.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Domain.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		0CB310A3565F6448B5BC35B9 /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
+		13BFE3B58E11FAC056C5FFC6 /* UserDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDTO.swift; sourceTree = "<group>"; };
+		13EFA5B24E7013499B486C2C /* BaseError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseError.swift; sourceTree = "<group>"; };
+		19F9B627B1C1ECCF4120E76F /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		4A08596540ACE64A15FF9F91 /* SplashAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashAPI.swift; sourceTree = "<group>"; };
 		4E75197C294DE74F5162FAA7 /* Data.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Data.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6151C73DC25713D25ADDC9E9 /* BaseAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseAPI.swift; sourceTree = "<group>"; };
+		6168BCA803897A2E3921FD1A /* SplashDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashDTO.swift; sourceTree = "<group>"; };
+		664996D1D04BC4EF1851E551 /* PostService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostService.swift; sourceTree = "<group>"; };
+		6717A72BFD3FCCBE7A7E0BA4 /* UserMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserMapper.swift; sourceTree = "<group>"; };
+		726787FD0788DBF83BC16121 /* DefaultSplashRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultSplashRepository.swift; sourceTree = "<group>"; };
 		742288D39DB3A440246920F5 /* CombineMoya.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = CombineMoya.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		76AB6E94CB626E2B27A77D69 /* PostAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostAPI.swift; sourceTree = "<group>"; };
+		7D08035744E740B19598B050 /* MoyaLoggingPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoyaLoggingPlugin.swift; sourceTree = "<group>"; };
+		80F645A7FDC40F97D2B71E1B /* UserAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserAPI.swift; sourceTree = "<group>"; };
+		8F63FDBF1B2EB2124DDC81F7 /* PostDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostDTO.swift; sourceTree = "<group>"; };
 		A3B0D3D8C7049B6856791C1D /* Alamofire.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Alamofire.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A767FB3C2736C0E58E6B5F4D /* UserService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserService.swift; sourceTree = "<group>"; };
+		A8A5072924214172E5D91050 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
+		ACEF611FF30CCDDAEE181DB3 /* BaseMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseMapper.swift; sourceTree = "<group>"; };
+		AE46EA76D426BA5E86100FA8 /* SplashService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashService.swift; sourceTree = "<group>"; };
+		B1B139093CE3A32FE27A2865 /* AuthPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthPlugin.swift; sourceTree = "<group>"; };
+		C7CC93DAC605DA75124776D3 /* Server.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Server.swift; sourceTree = "<group>"; };
 		D6D92AA65F88824A7589C1FF /* Data.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Data.swift; sourceTree = "<group>"; };
+		D9E50197DB829A87EBA37CC8 /* BaseProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseProvider.swift; sourceTree = "<group>"; };
+		DF313B13414D27472CA3DEFA /* PostMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostMapper.swift; sourceTree = "<group>"; };
 		E38D43CEE696BFEF020903BE /* Moya.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Moya.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F26090A2B19C5AA45B32A9C0 /* DefaultUserRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultUserRepository.swift; sourceTree = "<group>"; };
+		FA2C733233FE6C2AD8240B99 /* BaseDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseDTO.swift; sourceTree = "<group>"; };
+		FF62751516E45B1386682DAC /* DefaultPostRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultPostRepository.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		1971C4952ECB1A9C002E256A /* API */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = API; sourceTree = "<group>"; };
-		1971C4982ECB1AA6002E256A /* Network */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Network; sourceTree = "<group>"; };
-		1971C49B2ECB1AC6002E256A /* Service */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Service; sourceTree = "<group>"; };
-		1971C49E2ECB1ACB002E256A /* Repository */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Repository; sourceTree = "<group>"; };
-		1971C4C42ECC8D50002E256A /* DTO */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = DTO; sourceTree = "<group>"; };
-		1971C4C52ECC8D57002E256A /* Mapper */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Mapper; sourceTree = "<group>"; };
-		1971C4C62ECC8DF0002E256A /* Auth */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Auth; sourceTree = "<group>"; };
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		818FC900AD146A9A336966D5 /* Frameworks */ = {
@@ -74,6 +116,38 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		25CD373F233BA412817E2DBA /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				B1B139093CE3A32FE27A2865 /* AuthPlugin.swift */,
+				19F9B627B1C1ECCF4120E76F /* KeychainHelper.swift */,
+				A8A5072924214172E5D91050 /* SessionManager.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		647255CD65221C9CD4A43DED /* DTO */ = {
+			isa = PBXGroup;
+			children = (
+				FA2C733233FE6C2AD8240B99 /* BaseDTO.swift */,
+				8F63FDBF1B2EB2124DDC81F7 /* PostDTO.swift */,
+				6168BCA803897A2E3921FD1A /* SplashDTO.swift */,
+				13BFE3B58E11FAC056C5FFC6 /* UserDTO.swift */,
+			);
+			path = DTO;
+			sourceTree = "<group>";
+		};
+		73F3ED55BFDC2EF15878F5B6 /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				FF62751516E45B1386682DAC /* DefaultPostRepository.swift */,
+				726787FD0788DBF83BC16121 /* DefaultSplashRepository.swift */,
+				F26090A2B19C5AA45B32A9C0 /* DefaultUserRepository.swift */,
+				050263DDA587409393A9328A /* TokenRepository.swift */,
+			);
+			path = Repository;
+			sourceTree = "<group>";
+		};
 		8A6D38DA6706D1F4DD8A055B = {
 			isa = PBXGroup;
 			children = (
@@ -82,12 +156,42 @@
 			);
 			sourceTree = "<group>";
 		};
+		A0AA58D04D806D6F029CD199 /* Mapper */ = {
+			isa = PBXGroup;
+			children = (
+				ACEF611FF30CCDDAEE181DB3 /* BaseMapper.swift */,
+				DF313B13414D27472CA3DEFA /* PostMapper.swift */,
+				6717A72BFD3FCCBE7A7E0BA4 /* UserMapper.swift */,
+			);
+			path = Mapper;
+			sourceTree = "<group>";
+		};
+		A46DA33BCE1E2288153B2AC3 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				D9E50197DB829A87EBA37CC8 /* BaseProvider.swift */,
+				7D08035744E740B19598B050 /* MoyaLoggingPlugin.swift */,
+				0CB310A3565F6448B5BC35B9 /* NetworkManager.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
 		AABE3A120DFAA5B30C74694C /* InfoPlists */ = {
 			isa = PBXGroup;
 			children = (
 				033B57EACF093CA22F91EAB9 /* Data-Info.plist */,
 			);
 			path = InfoPlists;
+			sourceTree = "<group>";
+		};
+		B119E31677D59F7802A67D11 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				664996D1D04BC4EF1851E551 /* PostService.swift */,
+				AE46EA76D426BA5E86100FA8 /* SplashService.swift */,
+				A767FB3C2736C0E58E6B5F4D /* UserService.swift */,
+			);
+			path = Service;
 			sourceTree = "<group>";
 		};
 		C25E2D135BFBAC1019949D62 /* Derived */ = {
@@ -101,16 +205,27 @@
 		C590795A2658F92D49B27E8D /* Sources */ = {
 			isa = PBXGroup;
 			children = (
-				1971C4C62ECC8DF0002E256A /* Auth */,
-				1971C4C52ECC8D57002E256A /* Mapper */,
-				1971C4C42ECC8D50002E256A /* DTO */,
-				1971C49E2ECB1ACB002E256A /* Repository */,
-				1971C49B2ECB1AC6002E256A /* Service */,
-				1971C4982ECB1AA6002E256A /* Network */,
-				1971C4952ECB1A9C002E256A /* API */,
+				E231B74EC066E02AB86DF723 /* API */,
+				25CD373F233BA412817E2DBA /* Auth */,
+				647255CD65221C9CD4A43DED /* DTO */,
+				A0AA58D04D806D6F029CD199 /* Mapper */,
+				A46DA33BCE1E2288153B2AC3 /* Network */,
+				73F3ED55BFDC2EF15878F5B6 /* Repository */,
+				B119E31677D59F7802A67D11 /* Service */,
 				D6D92AA65F88824A7589C1FF /* Data.swift */,
 			);
 			path = Sources;
+			sourceTree = "<group>";
+		};
+		E231B74EC066E02AB86DF723 /* API */ = {
+			isa = PBXGroup;
+			children = (
+				F17634887C6DAC62577B1309 /* Base */,
+				76AB6E94CB626E2B27A77D69 /* PostAPI.swift */,
+				4A08596540ACE64A15FF9F91 /* SplashAPI.swift */,
+				80F645A7FDC40F97D2B71E1B /* UserAPI.swift */,
+			);
+			path = API;
 			sourceTree = "<group>";
 		};
 		EF3121301A12FEB266E0B923 /* Project */ = {
@@ -120,6 +235,16 @@
 				C590795A2658F92D49B27E8D /* Sources */,
 			);
 			name = Project;
+			sourceTree = "<group>";
+		};
+		F17634887C6DAC62577B1309 /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				6151C73DC25713D25ADDC9E9 /* BaseAPI.swift */,
+				13EFA5B24E7013499B486C2C /* BaseError.swift */,
+				C7CC93DAC605DA75124776D3 /* Server.swift */,
+			);
+			path = Base;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -138,15 +263,6 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				1971C4952ECB1A9C002E256A /* API */,
-				1971C4982ECB1AA6002E256A /* Network */,
-				1971C49B2ECB1AC6002E256A /* Service */,
-				1971C49E2ECB1ACB002E256A /* Repository */,
-				1971C4C42ECC8D50002E256A /* DTO */,
-				1971C4C52ECC8D57002E256A /* Mapper */,
-				1971C4C62ECC8DF0002E256A /* Auth */,
-			);
 			name = Data;
 			packageProductDependencies = (
 			);
@@ -161,7 +277,6 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1620;
 				ORGANIZATIONNAME = sanghyeon;
 			};
 			buildConfigurationList = BDB112DA78B2B42275EC3A62 /* Build configuration list for PBXProject "Data" */;
@@ -197,7 +312,33 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				37ABF1F23301F9CEA4E42572 /* BaseAPI.swift in Sources */,
+				C6228DA83CA85A9C3CE125FA /* BaseError.swift in Sources */,
+				553D2CE80FA966FF654682AD /* Server.swift in Sources */,
+				B213BE3C880401868D06AEA4 /* PostAPI.swift in Sources */,
+				5E0BF61B28F4E905B8C9481C /* SplashAPI.swift in Sources */,
+				C651450F55B1CD9A8F1959D5 /* UserAPI.swift in Sources */,
+				1F6CC88B68749752472735E0 /* AuthPlugin.swift in Sources */,
+				C2A87053C2062E56B0397912 /* KeychainHelper.swift in Sources */,
+				E7BE64495BA28717D4B71BC1 /* SessionManager.swift in Sources */,
+				54A2E62D0EC1FE15C4EC0D50 /* BaseDTO.swift in Sources */,
+				555C75D039682D2DE71B0A72 /* PostDTO.swift in Sources */,
+				49A1DA52505177BD3257FDA1 /* SplashDTO.swift in Sources */,
+				F94A245293316813B9043311 /* UserDTO.swift in Sources */,
 				73E2CFE7B15DA84447EEB8D8 /* Data.swift in Sources */,
+				FA067152ED4AD250FE41C8F4 /* BaseMapper.swift in Sources */,
+				B8034F0D29AA8E07C019DA41 /* PostMapper.swift in Sources */,
+				C123CA3461D0363FE50277D4 /* UserMapper.swift in Sources */,
+				88C3254258A9147BB32522D0 /* BaseProvider.swift in Sources */,
+				7FB70958E7BF4019A5C80763 /* MoyaLoggingPlugin.swift in Sources */,
+				7695E8C3B2189E4D89ACCA50 /* NetworkManager.swift in Sources */,
+				6F9BE73DB268A53493550E6B /* DefaultPostRepository.swift in Sources */,
+				5B653EC03CA41EE5997F7A36 /* DefaultSplashRepository.swift in Sources */,
+				C02E6B51FD1D73FF8E93DAB3 /* DefaultUserRepository.swift in Sources */,
+				E6785667C8E247C344474CBB /* TokenRepository.swift in Sources */,
+				80C880AA3A81459FC698D45B /* PostService.swift in Sources */,
+				39979C54A15F6F7715CF11D1 /* SplashService.swift in Sources */,
+				612CFFA03A1B7D82B2BE3BA0 /* UserService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -228,7 +369,10 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
 				SWIFT_COMPILATION_MODE = singlefile;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -277,7 +421,6 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -364,7 +507,6 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
